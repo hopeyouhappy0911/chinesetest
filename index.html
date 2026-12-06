@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026 學年上學期高一級大測（二）終極整合溫習筆記與自測系統｜含名句二</title>
+<style>
+  :root {
+    --primary: #1e3a8a;
+    --primary-light: #eff6ff;
+    --accent: #b45309;
+    --accent-light: #fffbeb;
+    --success: #15803d;
+    --success-bg: #dcfce7;
+    --danger: #b91c1c;
+    --danger-bg: #fee2e2;
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #e2e8f0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang HK", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    margin: 0;
+    padding: 0;
+  }
+  .top-bar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--primary);
+    color: #fff;
+    padding: 12px 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  }
+  .top-bar-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .brand {
+    font-weight: 700;
+    font-size: 1.05rem;
+  }
+  .brand small {
+    display: block;
+    font-weight: 400;
+    font-size: 0.8rem;
+    opacity: 0.85;
+  }
+  .nav-tabs {
+    display: flex;
+    gap: 8px;
+  }
+  .tab-btn {
+    border: 1px solid rgba(255,255,255,0.35);
+    background: rgba(255,255,255,0.12);
+    color: #fff;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .tab-btn.active {
+    background: #fff;
+    color: var(--primary);
+    border-color: #fff;
+  }
+  .container {
+    max-width: 960px;
+    margin: 20px auto 60px;
+    padding: 0 16px;
+  }
+  .section-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  }
+  h2 {
+    color: var(--primary);
+    border-left: 4px solid var(--primary);
+    padding-left: 10px;
+    margin-top: 0;
+    font-size: 1.25rem;
+  }
+  h3 {
+    color: #0f172a;
+    margin-top: 18px;
+    margin-bottom: 8px;
+    font-size: 1.08rem;
+  }
+  .badge {
+    display: inline-block;
+    background: var(--primary-light);
+    color: var(--primary);
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 6px;
+    margin-right: 6px;
+  }
+  .highlight {
+    background: #fef08a;
+    padding: 0 4px;
+    border-radius: 3px;
+    font-weight: 600;
+  }
+  .qa-box {
+    background: #f8fafc;
+    border-left: 3px solid var(--accent);
+    padding: 12px 16px;
+    border-radius: 0 8px 8px 0;
+    margin: 10px 0;
+  }
+  .qa-q {
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 6px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 0.94rem;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 10px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--primary-light);
+    color: var(--primary);
+    font-weight: 700;
+  }
+  .vocab-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 8px;
+    margin: 10px 0;
+  }
+  .vocab-item {
+    background: var(--accent-light);
+    border: 1px solid #fde68a;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+  }
+  .syntax-demo {
+    background: #f1f5f9;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    margin: 8px 0;
+  }
+  .bar-1 { color: #dc2626; font-weight: 900; padding: 0 4px; }
+  .bar-2 { color: #2563eb; font-weight: 900; padding: 0 4px; }
+  /* Quiz UI */
+  .hidden { display: none !important; }
+  .quiz-dashboard {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+  .score-stats {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    font-size: 0.95rem;
+  }
+  .stat-pill {
+    background: var(--primary-light);
+    color: var(--primary);
+    padding: 5px 12px;
+    border-radius: 8px;
+    font-weight: 700;
+  }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+  .filter-btn {
+    background: #fff;
+    border: 1px solid var(--border);
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--text);
+  }
+  .filter-btn.active {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .action-btn {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.88rem;
+  }
+  .action-btn.secondary {
+    background: #475569;
+  }
+  .q-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-bottom: 16px;
+  }
+  .q-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+  }
+  .q-tag {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--primary);
+    background: var(--primary-light);
+    padding: 2px 8px;
+    border-radius: 6px;
+  }
+  .q-title {
+    font-weight: 700;
+    font-size: 1.04rem;
+    margin-bottom: 12px;
+    color: #0f172a;
+  }
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .opt-btn {
+    text-align: left;
+    background: #f8fafc;
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 0.96rem;
+    cursor: pointer;
+    transition: all 0.15s;
+    color: var(--text);
+    line-height: 1.5;
+  }
+  .opt-btn:hover:not(:disabled) {
+    border-color: var(--primary);
+    background: var(--primary-light);
+  }
+  .opt-btn.correct {
+    background: var(--success-bg);
+    border-color: var(--success);
+    color: #14532d;
+    font-weight: 600;
+  }
+  .opt-btn.wrong {
+    background: var(--danger-bg);
+    border-color: var(--danger);
+    color: #7f1d1d;
+  }
+  .explanation {
+    margin-top: 12px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 0.92rem;
+    background: #f1f5f9;
+    border-left: 4px solid var(--primary);
+  }
+  .explanation.right-exp {
+    border-left-color: var(--success);
+    background: #f0fdf4;
+  }
+  .explanation.wrong-exp {
+    border-left-color: var(--danger);
+    background: #fef2f2;
+  }
+  @media print {
+    .top-bar, #quiz-view { display: none !important; }
+    #notes-view { display: block !important; }
+    .section-card { break-inside: avoid; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<div class="top-bar">
+  <div class="top-bar-inner">
+    <div class="brand">
+      2026 高一級大測（二）語文溫習與自測
+      <small>考試時間：2026年12月7日（星期一）第一、二節｜含名句二專區</small>
+    </div>
+    <div class="nav-tabs">
+      <button class="tab-btn active" id="btn-notes" onclick="switchMode('notes')">📖 溫習筆記</button>
+      <button class="tab-btn" id="btn-quiz" onclick="switchMode('quiz')">✍️ 考前做題</button>
+    </div>
+  </div>
+</div>
+<div class="container">
+  <!-- ==================== 溫習筆記模式（原有內容保留 + 新增名句二筆記卡） ==================== -->
+  <div id="notes-view">
+    <div class="section-card">
+      <h2>一、 文體與文學常識（名詞解釋必背）</h2>
+      <p><span class="badge">韻文</span>泛指文章中用韻或押韻的文體，如詩、詞、曲、歌謠、賦，以及有韻的頌、贊、箴銘、哀誄等。</p>
+      <p><span class="badge">賦</span>介於韻文與散文之間的綜合性文體，古代歸類為韻文。起源於戰國末期，由《詩經》與《楚辭》演變而來。句子以四言、六言為主，講求文采，多採用問答形式和鋪張手法。向駢文方向發展為「駢賦」和「律賦」；向散文方向發展為「文賦」。蘇軾《赤壁賦》（又稱《前赤壁賦》）是宋代文賦最高代表作，融合了散文的流暢自然與韻文的音律美感。</p>
+      <p><span class="badge">先秦散文</span>分為<strong>說理（諸子）散文</strong>（儒家《論語》《孟子》《荀子》、道家《莊子》、法家《韓非子》）和<strong>敘事（歷史）散文</strong>（《春秋》《左傳》《尚書》《國語》《戰國策》）。</p>
+      <p><span class="badge">諸子十家</span>儒、道、陰陽、法、名、墨、縱橫、雜、農、小說。</p>
+    </div>
+    <div class="section-card">
+      <h2>二、 課文重點與問答必背</h2>
+      <h3>1. 《知魚之樂》（自習課文）</h3>
+      <ul>
+        <li><strong>出處與體裁</strong>：選自《莊子·秋水篇》，體裁為<span class="highlight">寓言體</span>。</li>
+        <li><strong>作者莊子</strong>：名周，戰國時宋國蒙人，道家學派代表人物。人生觀主張順任自然，反對世俗文化與禮教束縛；政治上否定法制；追求撇開成見成規、開敞澄清的心靈與逍遙觀賞的人生。</li>
+        <li><strong>《莊子》一書</strong>：今存三十三篇。內篇（七篇）一般信為莊子手著；外篇和雜篇（共二十六篇）可能出自莊子門人和後學之手。</li>
+      </ul>
+      <h3>2. 《蘇秦約縱》</h3>
+      <div class="qa-box">
+        <div class="qa-q">問：蘇秦的嫂嫂在他封相前後截然不同的行為，反映了怎樣的人情世態？</div>
+        <div><strong>答</strong>：「前倨後恭」形容人很勢利，先前傲慢，後來恭敬。蘇秦游說秦惠王失敗回家，形容枯槁、衣衫襤褸、垂頭喪氣，嫂嫂不替他弄飯（前倨）；後來他當上趙國丞相，出使楚國途經洛陽，嫂嫂在三十里郊外迎接，伏地爬行道歉（後恭），並坦白原因為「以季子位尊而多金」。這反映了世人勢利，有金錢、地位別人就爭著奉承，否則不加理睬的<strong>「人情冷暖」、「世態炎涼」</strong>。</div>
+      </div>
+      <h3>3. 《寡人之於國也章》（選自《孟子·梁惠王上》）</h3>
+      <div class="qa-box">
+        <div class="qa-q">問：孟子怎樣指出梁惠王所行的實非仁政？</div>
+        <div><strong>答</strong>：通過<strong>委婉諷諫</strong>，並沒有直指其非：<br>
+        1. 說「五十步笑百步」的寓言故事為喻。<br>
+        2. 用戰爭打比方，指出惠王好戰。<br>
+        3. 具體說明仁政的內容，暗指惠王施政正好相反。<br>
+        4. 舉述「狗彘食人食而不知檢，塗有餓莩而不知發」作類比，委婉諷諭惠王行揮霍殘民之政。</div>
+      </div>
+      <h3>4. 《赤壁賦》（蘇軾）</h3>
+      <div class="qa-box">
+        <div class="qa-q">問：《赤壁賦》以何為線索？課文是如何表現作者的感情變化的？</div>
+        <div><strong>答</strong>：全文以<strong>作者的感情變化</strong>為線索，經歷「樂—悲—樂」三個層次：<br>
+        1. <strong>第一層（樂）</strong>：寫與客秋夜泛舟赤壁之下，面對清風明月、水波不興的江景，舉酒誦詩，表現出賞景飲酒、物我兩忘的<strong>愉悅暢快</strong>之情。<br>
+        2. <strong>第二層（悲）</strong>：因客吹洞簫，簫聲悲涼幽怨，引發主客問答。客感嘆曹操等英雄消逝，並哀嘆人生短促、生命渺小，流露出對人生無常的<strong>悲傷感傷</strong>之情。<br>
+        3. <strong>第三層（轉樂）</strong>：最後蘇子以「水」與「月」為喻，闡明萬物「變與不變」的相對哲理，指出清風明月是造物者的無盡寶藏，可與友人共同享用，從而擺脫苦悶，轉為<strong>曠達超脫</strong>的喜悅之情。</div>
+      </div>
+    </div>
+    <div class="section-card">
+      <h2>三、 蘇詞與辛詞對比閱讀（《念奴嬌》vs《永遇樂》）</h2>
+      <table>
+        <thead>
+          <tr>
+            <th style="width:16%;">比較項目</th>
+            <th style="width:42%;">蘇軾《念奴嬌·赤壁懷古》</th>
+            <th style="width:42%;">辛棄疾《永遇樂·京口北固亭懷古》</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>共同特點</strong></td>
+            <td colspan="2">同屬<strong>豪放詞派</strong>（不受聲律束縛、題材廣闊宏富、筆勢縱放、氣象恢宏）；題材均為<strong>懷古抒情</strong>；共同詞語有「千古、風流、人道、江山、當年」。</td>
+          </tr>
+          <tr>
+            <td><strong>時代與背景</strong></td>
+            <td>北宋（相對安定）；作於被貶黃州期間。</td>
+            <td>南宋（民族矛盾尖銳、戰亂頻仍）；作於任鎮江知府期間。</td>
+          </tr>
+          <tr>
+            <td><strong>感情基調</strong></td>
+            <td>高逸曠達、灑脫疏朗、哲理深刻、自然清新（從痛苦中求超拔解脫）。</td>
+            <td>悲憤沉鬱、激情飛揚、憂國憂民、軍事色彩濃厚（對現實苦恨執著與掙扎奮鬥）。</td>
+          </tr>
+          <tr>
+            <td><strong>上闋典故</strong></td>
+            <td><strong>三國周郎赤壁</strong>：表達對英雄的敬仰懷念，感慨時光流逝、物是人非。</td>
+            <td>1. <strong>孫權</strong>：渴望救國的熱情。<br>2. <strong>劉裕</strong>：決心收復中原的遠大抱負。</td>
+          </tr>
+          <tr>
+            <td><strong>下闋典故</strong></td>
+            <td>（延續周瑜形象與自我對照）</td>
+            <td>1. <strong>劉義隆</strong>：委婉勸喻韓侂冑勿草率北伐。<br>2. <strong>拓跋燾（佛狸祠）</strong>：不滿南宋政權不圖恢復，感嘆百姓忘卻國恥。<br>3. <strong>廉頗</strong>：抒發壯志未酬、報國無門的苦悶。</td>
+          </tr>
+          <tr>
+            <td><strong>古今對比</strong></td>
+            <td><strong>周瑜 vs 自己</strong>：贊周瑜年少有為，嘆自己年歲將老、壯志難酬。</td>
+            <td>1. <strong>英雄業績 vs 可悲現實</strong>：諷刺南宋屈辱求和。<br>2. <strong>劉裕 vs 劉義隆</strong>：提出歷史經驗教訓。<br>3. <strong>揚州路 vs 佛狸祠</strong>：感嘆人們「和戎」媚敵。<br>4. <strong>廉頗 vs 自己</strong>：報國無門的憤懣。</td>
+          </tr>
+          <tr>
+            <td><strong>核心主旨</strong></td>
+            <td>仰慕古代英傑，感慨自己未能建立功業，對自然永恆與人生無常的反思。</td>
+            <td>抗金復國的愛國壯志、壯志難酬的悲憤，以及對國家命運的憂慮。</td>
+          </tr>
+          <tr>
+            <td><strong>主要修辭</strong></td>
+            <td>比喻、對仗、典故。</td>
+            <td>典故、對比。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="section-card">
+      <h2>四、 文言文重點句翻譯</h2>
+      <h3>1. 《寡人之於國也章》重點句</h3>
+      <p><strong>① 填然鼓之，兵刃既接，棄甲曳兵而走。或百步而後止，或五十步而後止。以五十步笑百步，則何如？</strong><br>
+      <span class="badge">譯文</span>戰鼓鼕鼕敲響，槍尖刀鋒剛一接觸，有些士兵就拋下盔甲，拖著兵器向後逃跑。有的人跑了一百步停住腳，有的人跑了五十步停住腳。那些跑了五十步的士兵，竟恥笑跑了一百步的士兵，可以嗎？</p>
+      <p><strong>② 不違農時，穀不可勝食也；數罟不入洿池，魚鱉不可勝食也；斧斤以時入山林，材木不可勝用也。</strong><br>
+      <span class="badge">譯文</span>如果在農民耕種收穫的季節，不去妨礙生產，糧食便會吃不盡；如果細密的魚網不到大的池沼裡去捕魚，魚鼈就會吃不完；如果砍伐樹木有一定的時間，木材就會用不盡。</p>
+      <p><strong>③ 謹庠序之教，申之以孝悌之義，頒白者不負戴于道路矣。七十者衣帛食肉，黎民不饑不寒，然而不王者，未之有也。</strong><br>
+      <span class="badge">譯文</span>重視學校的教育，反復再三說明孝順父母、敬愛兄長的大道理，那麼，鬚髮花白的老人也就不會自己背負或頂著重物在路上行走了。七十歲以上的人有絲綿衣穿，有肉吃，一般百姓餓不著，凍不�，這樣還不能使天下歸服，是從來不曾有過的事。</p>
+      <p><strong>④ 狗彘食人食而不知檢，塗有餓莩而不知發。</strong><br>
+      <span class="badge">譯文</span>富貴人家的豬狗吃人所吃的糧食，卻不約束制止；道路上有餓死的人，卻不知開倉濟民。</p>
+      <h3>2. 《赤壁賦》指定段落（「蘇子愀然……吾與子之所共適」）</h3>
+      <div class="vocab-grid">
+        <div class="vocab-item"><strong>愀然</strong>：容色改變、憂愁的樣子</div>
+        <div class="vocab-item"><strong>危坐</strong>：端正地坐著</div>
+        <div class="vocab-item"><strong>相繆</strong>：盤繞、交錯</div>
+        <div class="vocab-item"><strong>釃酒／橫槊</strong>：斟酒／橫執長矛</div>
+        <div class="vocab-item"><strong>侶／友</strong>：以……為伴侶／朋友</div>
+        <div class="vocab-item"><strong>相屬</strong>：互相勸酒</div>
+        <div class="vocab-item"><strong>須臾／驟得</strong>：片刻／輕易得到</div>
+        <div class="vocab-item"><strong>盈虛／消長</strong>：圓缺／消減增長</div>
+        <div class="vocab-item"><strong>曾不能</strong>：連……也不能</div>
+        <div class="vocab-item"><strong>無盡藏／共適</strong>：無窮寶藏／共同享有</div>
+      </div>
+      <p><span class="badge">白話譯文</span>蘇軾容色變得憂愁，整理好衣襟端正地坐著，問客人說：「簫聲為什麼這樣悲涼呢？」客人回答說：「『月明星稀，烏鵲南飛』，這不是曹操的詩句嗎？向西望是夏口，向東望是武昌，山河相互環繞，草木茂盛一片蒼翠，這不正是曹操被周瑜圍困的地方嗎？當初他攻破荊州，攻下江陵，順著長江向東進軍的時候，戰船首尾相接長達千里，戰旗遮蔽了天空，他面對大江斟酒，橫執長矛吟詩，本來是一代英雄啊，可是如今又在哪裡呢？何況我與你在江邊捕魚打柴，與魚蝦作伴、與麋鹿為友，駕著一葉小船，舉起葫蘆酒杯互相勸飲。我們像蜉蝣一樣把短暫的生命寄託在天地之間，渺小得像大海裡的一粒小米。哀嘆我們生命的短暫，羨慕長江的無窮無盡。想要偕同仙人一起遨遊，懷抱明月永世長存。知道這是不可能輕易實現的，只好把餘音寄託在悲涼的秋風之中。」<br>
+      蘇軾說：「你可也知道那水和月亮嗎？江水總是不斷地流去，但始終沒有消逝；月亮時圓時缺，但最終也沒有增減。如果從那變化的一面去看，那麼天地萬物連一眨眼的工夫都不曾停止變化；如果從那不變的一面去看，那麼萬物和我們都是永恆無盡的，又何必羨慕長江呢！再說天地之間，萬物各有主人，如果不是我所擁有的，即使一絲一毫也不能拿取。只有江上的清風，和山間的明月，耳朵聽到了就成為聲音，眼睛看到了就成為美景，拿取它沒有人禁止，享用它不會窮盡，這是大自然無窮無盡的寶藏，也是我和你可以共同享用的。」</p>
+    </div>
+    <div class="section-card">
+      <h2>五、 語法：單複句與二重複句劃分</h2>
+      <p><strong>判別單句與複句</strong>：<strong>單句</strong>只有一套主謂結構（主語相同且結構單一即為單句）；<strong>複句</strong>由兩個或以上意義相關、結構上互不包含的分句組成。</p>
+      <table>
+        <thead>
+          <tr><th>類型</th><th>常用關聯詞</th><th>類型</th><th>常用關聯詞</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>1. 並列</strong></td><td>既……又……、不是……而是……</td><td><strong>6. 假設</strong></td><td>如果（倘若）……就……、即使……也……</td></tr>
+          <tr><td><strong>2. 承接</strong></td><td>首先……然後……、接著、便、於是</td><td><strong>7. 條件</strong></td><td>只要……就……、只有……才……、無論……都……</td></tr>
+          <tr><td><strong>3. 遞進</strong></td><td>不但（不僅）……而且（還、甚至）……</td><td><strong>8. 因果</strong></td><td>因為……所以……、之所以……是因為……</td></tr>
+          <tr><td><strong>4. 選擇</strong></td><td>或者……或者……、與其……不如……、寧可……也不……</td><td><strong>9. 目的</strong></td><td>為了、以便、為的是、以免、免得、省得</td></tr>
+          <tr><td><strong>5. 轉折</strong></td><td>雖然（儘管）……但是（可是、卻）……、然而</td><td><strong>10. 解說</strong></td><td>即、也就是說、換句話說（或冒號、破折號引出解釋）</td></tr>
+        </tbody>
+      </table>
+      <h3>二重複句劃分步驟（第一層畫 <span class="bar-1">|</span> ，第二層畫 <span class="bar-2">||</span> ）</h3>
+      <ol>
+        <li><strong>數分句</strong>：按標點標出 ①、②、③。</li>
+        <li><strong>圈關聯</strong>：找出所有關聯詞並配對。</li>
+        <li><strong>定第一層（<span class="bar-1">|</span>）</strong>：優先找分號（；）處；其次找管得最寬的關聯詞斷點，或主語轉換處。</li>
+        <li><strong>定第二層（<span class="bar-2">||</span>）</strong>：在切開的兩半中，分別找出內部的分句邏輯關係並標註類型。</li>
+      </ol>
+      <div class="syntax-demo">
+        範例：① 儘管這次考試很難，<span class="bar-2">||（轉折）</span> ② 但是他平時基礎打得牢，<span class="bar-1">|（因果）</span> ③ 所以依然考出了高分。
+      </div>
+    </div>
+    <!-- ✅ 新增：名句二溫習卡 -->
+    <div class="section-card">
+      <h2>六、 名篇名句二（必背）</h2>
+      <table>
+        <thead><tr><th>序號</th><th>名句</th><th>出處</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>滿招損，謙受益</td><td>《尚書》</td></tr>
+          <tr><td>2</td><td>輔車相依，唇亡齒寒</td><td>《左傳˙僖公五年》</td></tr>
+          <tr><td>3</td><td>欲加之罪，其無辭乎（何患無辭）</td><td>《左傳˙僖公十年》</td></tr>
+          <tr><td>4</td><td>居安思危，思則有備，有備無患</td><td>《左傳˙襄公十一年》</td></tr>
+          <tr><td>5</td><td>外舉不棄仇，內舉不失親</td><td>《左傳˙襄公二十一年》</td></tr>
+          <tr><td>6</td><td>人心之不同，如其面焉</td><td>《左傳˙襄公三十一年》</td></tr>
+          <tr><td>7</td><td>人誰無過？過而能改，善莫大焉</td><td>《左傳˙宣公二年》</td></tr>
+          <tr><td>8</td><td>多行不義必自斃</td><td>《左傳˙隱公元年》</td></tr>
+          <tr><td>9</td><td>防民之口，甚於防川</td><td>《國語˙周語上》</td></tr>
+          <tr><td>10</td><td>前事不忘，後事之師</td><td>《戰國策˙趙策》</td></tr>
+          <tr><td>11</td><td>士為知己者死，女為悅己者容</td><td>《戰國策˙趙策》</td></tr>
+          <tr><td>12</td><td>亡羊而補牢，猶未遲也</td><td>《戰國策˙楚策》</td></tr>
+          <tr><td>13</td><td>日中則移，月滿則虧，物盛則衰</td><td>《戰國策˙秦策》</td></tr>
+          <tr><td>14</td><td>鷸蚌相爭，漁翁得利</td><td>《戰國策˙燕策》</td></tr>
+          <tr><td>15</td><td>知己知彼，百戰不殆</td><td>《孫子兵法˙謀攻》</td></tr>
+          <tr><td>16</td><td>功成而弗居。夫唯弗居，是以不去</td><td>《老子˙二章》</td></tr>
+          <tr><td>17</td><td>見素抱樸，少私寡欲</td><td>《老子˙十九章》</td></tr>
+          <tr><td>18</td><td>曲則全，枉則直</td><td>《老子˙二十二章》</td></tr>
+          <tr><td>19</td><td>知人者智，自知者明</td><td>《老子˙三十三章》</td></tr>
+          <tr><td>20</td><td>大方無隅，大器晚成，大音希聲，大象無形</td><td>《老子˙四十一章》</td></tr>
+          <tr><td>21</td><td>知足不辱，知止不殆</td><td>《老子˙四十四章》</td></tr>
+          <tr><td>22</td><td>大直若屈，大巧若拙</td><td>《老子˙四十五章》</td></tr>
+          <tr><td>23</td><td>禍兮福之所倚，福兮禍之所伏</td><td>《老子˙五十八章》</td></tr>
+          <tr><td>24</td><td>千里之行，始於足下</td><td>《老子˙六十四章》</td></tr>
+          <tr><td>25</td><td>天網恢恢，疏而不漏</td><td>《老子˙七十三章》</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="section-card">
+      <h2>七、 考前最後檢查清單（記得翻閱課本／Eclass）</h2>
+      <ul>
+        <li>《我與地壇》（自習課文）主旨與作者情感變化</li>
+        <li>「詞」的補充筆記（Eclass）</li>
+        <li>名句二（「滿招損，謙受益。」……「天網恢恢，疏而不漏。」）</li>
+        <li>百題 2026（一、二、三、四、九、十部分，No.16–20）</li>
+      </ul>
+    </div>
+  </div>
+  <!-- ==================== 考前做題模式 ==================== -->
+  <div id="quiz-view" class="hidden">
+    <div class="quiz-dashboard">
+      <div class="score-stats">
+        <div class="stat-pill">已作答：<span id="stat-answered">0</span> / <span id="stat-total">0</span></div>
+        <div class="stat-pill" style="background:#dcfce7;color:#15803d;">答對：<span id="stat-correct">0</span></div>
+        <div class="stat-pill" style="background:#fffbeb;color:#b45309;">正確率：<span id="stat-rate">0%</span></div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="action-btn secondary" id="btn-wrong-only" onclick="toggleWrongOnly()">🔍 只看錯題</button>
+        <button class="action-btn" onclick="resetQuiz()">🔄 全部重做</button>
+      </div>
+    </div>
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filterCategory('all', this)">全部題目</button>
+      <button class="filter-btn" onclick="filterCategory('lit', this)">文學常識與課文</button>
+      <button class="filter-btn" onclick="filterCategory('poem', this)">蘇辛詞與文言翻譯</button>
+      <button class="filter-btn" onclick="filterCategory('syntax', this)">單複句與二重複句</button>
+      <button class="filter-btn" onclick="filterCategory('mingju2', this)">名句二</button>
+    </div>
+    <div id="quiz-container"></div>
+  </div>
+</div>
+<script>
+const questions = [
+// ========== 原本 1-20 舊題完整保留 ==========
+{id:1,cat:"lit",catName:"文學常識",q:"下列關於「賦」這一文體的敘述，哪一項是錯誤的？",opts:["A. 賦是介於韻文與散文之間的綜合性文體，古代歸類為韻文。","B. 起源於戰國末期，由《詩經》與《楚辭》演變而來。","C. 句子以五言、七言為主，講求平仄對仗，完全不使用問答形式。","D. 蘇軾《赤壁賦》是宋代文賦的最高代表作，融合散文流暢與韻文音律。"],ans:2,exp:"賦的句子以「四言、六言」為主，講求文采，多採用「問答形式」和「鋪張手法」（如《赤壁賦》即採用主客問答）。"},
+{id:2,cat:"lit",catName:"文學常識",q:"先秦散文一般分為「說理（諸子）散文」和「敘事（歷史）散文」兩大類，下列哪組全部屬於「說理散文」？",opts:["A. 《論語》、《莊子》、《韓非子》","B. 《孟子》、《左傳》、《戰國策》","C. 《荀子》、《國語》、《尚書》","D. 《春秋》、《莊子》、《孟子》"],ans:0,exp:"說理散文代表作：儒家《論語》《孟子》《荀子》、道家《莊子》、法家《韓非子》。《左傳》《戰國策》《國語》《尚書》《春秋》皆為敘事（歷史）散文。"},
+{id:3,cat:"lit",catName:"《知魚之樂》",q:"關於《知魚之樂》一文及莊子，下列哪項說法正確？",opts:["A. 本文選自《莊子·逍遙遊》，體裁為語錄體。","B. 莊子名周，戰國時齊國人，政治上主張嚴刑峻法。","C. 《莊子》今存三十三篇，一般相信外篇與雜篇共二十六篇為莊子親自手著。","D. 本文選自《莊子·秋水篇》，體裁為寓言體，莊子追求撇開成見、開敞澄清的心靈。"],ans:3,exp:"《知魚之樂》選自《莊子·秋水篇》，體裁為「寓言體」；莊子是戰國時「宋國蒙人」，否定法制；《莊子》內篇（七篇）一般信為莊子手著，外篇和雜篇（二十六篇）則可能出自門人和後學。"},
+{id:4,cat:"lit",catName:"《蘇秦約縱》",q:"在《蘇秦約縱》中，蘇秦的嫂嫂在他封相後「蛇行匍伏，四拜自跪而謝」，並坦白原因是「以季子位尊而多金」。這反映了什麼人情世態？",opts:["A. 長幼有序、兄友弟恭的傳統宗法倫理","B. 世人勢利、「前倨後恭」的人情冷暖與世態炎涼","C. 戰國時期縱橫家游說成功後的政治特權","D. 家人之間對蘇秦多年苦讀的真誠敬佩"],ans:1,exp:"蘇秦落魄時嫂嫂不為炊（「前倨」），發達後嫂嫂三十里外伏地迎接（「後恭」），正反映了世人勢利、趨炎附勢的「人情冷暖」、「世態炎涼」。"},
+{id:5,cat:"lit",catName:"《寡人之於國也章》",q:"孟子在《寡人之於國也章》中，並未採用下列哪一種方法來委婉諷諫梁惠王所行實非仁政？",opts:["A. 說「五十步笑百步」的寓言故事為喻，指出梁惠王與鄰國之政無本質區別。","B. 用戰爭打比方，委婉指出梁惠王好戰殘民。","C. 直接當面斥責梁惠王昏庸無道，威脅將離魏赴齊。","D. 舉「狗彘食人食而不知檢，塗有餓莩而不知發」作類比，諷諭其揮霍殘民。"],ans:2,exp:"孟子採用的是「委婉諷諫」，並「沒有直指其非」，而是通過寓言設喻、戰爭比方、說明仁政內容及類比諷諭四個步驟進行。"},
+{id:6,cat:"lit",catName:"《赤壁賦》",q:"《赤壁賦》全文以作者的感情變化為線索，其感情起伏的正確順序與內容是：",opts:["A. 悲（嘆戰亂）→ 樂（飲酒放歌）→ 悲（感懷被貶）","B. 樂（泛舟賞景飲酒）→ 悲（聞簫嘆人生短促）→ 樂（悟水月變與不變之理）","C. 樂（追慕周瑜功業）→ 悲（哀嘆壯志難酬）→ 樂（決定歸隱山林）","D. 悲（秋夜淒涼）→ 樂（主客問答暢飲）→ 悲（宴終人散）"],ans:1,exp:"《赤壁賦》感情線索為「樂—悲—樂」：第一層賞景泛舟之「樂」；第二層洞簫悲涼引發人生短促之「悲」；第三層以水月為喻闡明變與不變哲理後的曠達之「樂」。"},
+{id:7,cat:"lit",catName:"文學常識",q:"先秦諸子「十家」之中，不包含下列哪一家？",opts:["A. 陰陽家","B. 縱橫家","C. 小說家","D. 兵家"],ans:3,exp:"諸子十家為：儒、道、陰陽、法、名、墨、縱橫、雜、農、小說（《漢書·藝文志》記載「諸子十家，其可觀者九家而已」，不包含兵家）。"},
+{id:8,cat:"poem",catName:"蘇辛詞對比",q:"下列關於蘇軾《念奴嬌·赤壁懷古》與辛棄疾《永遇樂·京口北固亭懷古》的比較，哪一項是正確的？",opts:["A. 蘇詞作於南宋戰亂時期，基調悲憤沉鬱；辛詞作於北宋安定時期，基調高逸曠達。","B. 兩首詞同屬豪放詞派，均出現「千古、風流、人道、江山、當年」等共同詞語。","C. 蘇詞主要運用對比修辭，不涉及歷史典故；辛詞則通篇只用比喻。","D. 蘇詞抒發抗金復國的愛國壯志；辛詞則追求從痛苦中超拔解脫。"],ans:1,exp:"蘇詞作於北宋（高逸曠達），辛詞作於南宋（悲憤沉鬱）；兩首詞同屬豪放詞派，且確實有「千古、風流、人道、江山、當年」等共同詞語。"},
+{id:9,cat:"poem",catName:"蘇辛詞對比",q:"在《永遇樂·京口北固亭懷古》下闋中，辛棄疾運用了「劉義隆（元嘉草草）」的典故，其主要作用是什麼？",opts:["A. 讚揚南朝宋文帝北伐的英勇氣概","B. 表達作者渴望像孫權一樣坐鎮江東的熱情","C. 委婉勸喻當權者（韓侂冑）切勿草率北伐行事","D. 感嘆北方百姓在金人統治下忘卻國恥"],ans:2,exp:"下闋三個典故作用：①劉義隆：委婉勸喻韓侂冑不要草率行事；②拓跋燾（佛狸祠）：不滿南宋不圖恢復及百姓忘卻國恥；③廉頗：抒發壯志未酬、報國無門的苦悶。"},
+{id:10,cat:"poem",catName:"蘇辛詞對比",q:"辛棄疾在《永遇樂》中運用「廉頗」典故，與自己形成古今對比，抒發了怎樣的情感？",opts:["A. 報國無門、壯志難酬的苦悶與憤懣","B. 年老體衰、渴望告老還鄉的閒適","C. 對歷史人物貪婪好戰的批判","D. 對自然永恆與人生無常的哲理反思"],ans:0,exp:"廉頗年老仍思為國效力卻遭小人排擠，辛棄疾以廉頗自比，抒發自己空有抗金抱負卻報國無門的憤懣與苦悶。"},
+{id:11,cat:"poem",catName:"《寡人之於國也章》翻譯",q:"《寡人之於國也章》中「數罟不入洿池，魚鱉不可勝食也」的「數罟」與「洿池」分別解作什麼？",opts:["A. 計算魚網的數量 ／ 乾涸的池塘","B. 細密的魚網 ／ 大的池沼（深池）","C. 破損的魚網 ／ 流動的河水","D. 多次撒網 ／ 人工開鑿的水渠"],ans:1,exp:"「數（cù）
