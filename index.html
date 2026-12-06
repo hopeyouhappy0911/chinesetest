@@ -47,20 +47,9 @@
     justify-content: space-between;
     gap: 10px;
   }
-  .brand {
-    font-weight: 700;
-    font-size: 1.05rem;
-  }
-  .brand small {
-    display: block;
-    font-weight: 400;
-    font-size: 0.8rem;
-    opacity: 0.85;
-  }
-  .nav-tabs {
-    display: flex;
-    gap: 8px;
-  }
+  .brand { font-weight: 700; font-size: 1.05rem; }
+  .brand small { display: block; font-weight: 400; font-size: 0.8rem; opacity: 0.85; }
+  .nav-tabs { display: flex; gap: 8px; }
   .tab-btn {
     border: 1px solid rgba(255,255,255,0.35);
     background: rgba(255,255,255,0.12);
@@ -72,16 +61,8 @@
     cursor: pointer;
     transition: all 0.2s;
   }
-  .tab-btn.active {
-    background: #fff;
-    color: var(--primary);
-    border-color: #fff;
-  }
-  .container {
-    max-width: 960px;
-    margin: 20px auto 60px;
-    padding: 0 16px;
-  }
+  .tab-btn.active { background: #fff; color: var(--primary); border-color: #fff; }
+  .container { max-width: 960px; margin: 20px auto 60px; padding: 0 16px; }
   .section-card {
     background: var(--card);
     border: 1px solid var(--border);
@@ -97,12 +78,7 @@
     margin-top: 0;
     font-size: 1.25rem;
   }
-  h3 {
-    color: #0f172a;
-    margin-top: 18px;
-    margin-bottom: 8px;
-    font-size: 1.08rem;
-  }
+  h3 { color: #0f172a; margin-top: 18px; margin-bottom: 8px; font-size: 1.08rem; }
   .badge {
     display: inline-block;
     background: var(--primary-light);
@@ -113,12 +89,7 @@
     border-radius: 6px;
     margin-right: 6px;
   }
-  .highlight {
-    background: #fef08a;
-    padding: 0 4px;
-    border-radius: 3px;
-    font-weight: 600;
-  }
+  .highlight { background: #fef08a; padding: 0 4px; border-radius: 3px; font-weight: 600; }
   .qa-box {
     background: #f8fafc;
     border-left: 3px solid var(--accent);
@@ -126,28 +97,10 @@
     border-radius: 0 8px 8px 0;
     margin: 10px 0;
   }
-  .qa-q {
-    font-weight: 700;
-    color: var(--accent);
-    margin-bottom: 6px;
-  }
-  table {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 12px 0;
-    font-size: 0.94rem;
-  }
-  th, td {
-    border: 1px solid var(--border);
-    padding: 10px 12px;
-    text-align: left;
-    vertical-align: top;
-  }
-  th {
-    background: var(--primary-light);
-    color: var(--primary);
-    font-weight: 700;
-  }
+  .qa-q { font-weight: 700; color: var(--accent); margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.94rem; }
+  th, td { border: 1px solid var(--border); padding: 10px 12px; text-align: left; vertical-align: top; }
+  th { background: var(--primary-light); color: var(--primary); font-weight: 700; }
   .vocab-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
@@ -170,7 +123,6 @@
   }
   .bar-1 { color: #dc2626; font-weight: 900; padding: 0 4px; }
   .bar-2 { color: #2563eb; font-weight: 900; padding: 0 4px; }
-  /* Quiz UI */
   .hidden { display: none !important; }
   .quiz-dashboard {
     background: var(--card);
@@ -184,12 +136,7 @@
     align-items: center;
     gap: 12px;
   }
-  .score-stats {
-    display: flex;
-    gap: 16px;
-    flex-wrap: wrap;
-    font-size: 0.95rem;
-  }
+  .score-stats { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.95rem; }
   .stat-pill {
     background: var(--primary-light);
     color: var(--primary);
@@ -197,12 +144,7 @@
     border-radius: 8px;
     font-weight: 700;
   }
-  .filter-bar {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-bottom: 16px;
-  }
+  .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
   .filter-btn {
     background: #fff;
     border: 1px solid var(--border);
@@ -213,11 +155,7 @@
     font-weight: 600;
     color: var(--text);
   }
-  .filter-btn.active {
-    background: var(--primary);
-    color: #fff;
-    border-color: var(--primary);
-  }
+  .filter-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
   .action-btn {
     background: var(--accent);
     color: #fff;
@@ -228,9 +166,7 @@
     font-weight: 600;
     font-size: 0.88rem;
   }
-  .action-btn.secondary {
-    background: #475569;
-  }
+  .action-btn.secondary { background: #475569; }
   .q-card {
     background: var(--card);
     border: 1px solid var(--border);
@@ -252,17 +188,8 @@
     padding: 2px 8px;
     border-radius: 6px;
   }
-  .q-title {
-    font-weight: 700;
-    font-size: 1.04rem;
-    margin-bottom: 12px;
-    color: #0f172a;
-  }
-  .options-list {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
+  .q-title { font-weight: 700; font-size: 1.04rem; margin-bottom: 12px; color: #0f172a; }
+  .options-list { display: flex; flex-direction: column; gap: 8px; }
   .opt-btn {
     text-align: left;
     background: #f8fafc;
@@ -275,21 +202,9 @@
     color: var(--text);
     line-height: 1.5;
   }
-  .opt-btn:hover:not(:disabled) {
-    border-color: var(--primary);
-    background: var(--primary-light);
-  }
-  .opt-btn.correct {
-    background: var(--success-bg);
-    border-color: var(--success);
-    color: #14532d;
-    font-weight: 600;
-  }
-  .opt-btn.wrong {
-    background: var(--danger-bg);
-    border-color: var(--danger);
-    color: #7f1d1d;
-  }
+  .opt-btn:hover:not(:disabled) { border-color: var(--primary); background: var(--primary-light); }
+  .opt-btn.correct { background: var(--success-bg); border-color: var(--success); color: #14532d; font-weight: 600; }
+  .opt-btn.wrong { background: var(--danger-bg); border-color: var(--danger); color: #7f1d1d; }
   .explanation {
     margin-top: 12px;
     padding: 10px 14px;
@@ -298,14 +213,65 @@
     background: #f1f5f9;
     border-left: 4px solid var(--primary);
   }
-  .explanation.right-exp {
-    border-left-color: var(--success);
-    background: #f0fdf4;
+  .explanation.right-exp { border-left-color: var(--success); background: #f0fdf4; }
+  .explanation.wrong-exp { border-left-color: var(--danger); background: #fef2f2; }
+  .empty-tip {
+    background: var(--card);
+    border: 1px dashed var(--border);
+    border-radius: 12px;
+    padding: 28px;
+    text-align: center;
+    color: var(--muted);
   }
-  .explanation.wrong-exp {
-    border-left-color: var(--danger);
-    background: #fef2f2;
+  /* 名句二瀏覽卡 */
+  .mj-toolbar {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px 18px;
+    margin-bottom: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
   }
+  .mj-search {
+    flex: 1 1 240px;
+    padding: 8px 12px;
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    font-size: 0.94rem;
+    outline: none;
+  }
+  .mj-search:focus { border-color: var(--primary); }
+  .mj-count { font-size: 0.88rem; color: var(--muted); font-weight: 600; }
+  .mj-list { display: flex; flex-direction: column; gap: 10px; }
+  .mj-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 10px;
+    padding: 12px 16px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .mj-num {
+    flex: 0 0 34px;
+    height: 34px;
+    background: var(--accent-light);
+    color: var(--accent);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.9rem;
+  }
+  .mj-body { flex: 1; }
+  .mj-text { font-weight: 700; font-size: 1.02rem; color: #0f172a; margin-bottom: 2px; }
+  .mj-src { font-size: 0.86rem; color: var(--muted); }
   @media print {
     .top-bar, #quiz-view { display: none !important; }
     #notes-view { display: block !important; }
@@ -327,7 +293,7 @@
   </div>
 </div>
 <div class="container">
-  <!-- ==================== 溫習筆記模式（原有內容保留 + 新增名句二筆記卡） ==================== -->
+  <!-- ==================== 溫習筆記模式 ==================== -->
   <div id="notes-view">
     <div class="section-card">
       <h2>一、 文體與文學常識（名詞解釋必背）</h2>
@@ -426,9 +392,9 @@
       <p><strong>① 填然鼓之，兵刃既接，棄甲曳兵而走。或百步而後止，或五十步而後止。以五十步笑百步，則何如？</strong><br>
       <span class="badge">譯文</span>戰鼓鼕鼕敲響，槍尖刀鋒剛一接觸，有些士兵就拋下盔甲，拖著兵器向後逃跑。有的人跑了一百步停住腳，有的人跑了五十步停住腳。那些跑了五十步的士兵，竟恥笑跑了一百步的士兵，可以嗎？</p>
       <p><strong>② 不違農時，穀不可勝食也；數罟不入洿池，魚鱉不可勝食也；斧斤以時入山林，材木不可勝用也。</strong><br>
-      <span class="badge">譯文</span>如果在農民耕種收穫的季節，不去妨礙生產，糧食便會吃不盡；如果細密的魚網不到大的池沼裡去捕魚，魚鼈就會吃不完；如果砍伐樹木有一定的時間，木材就會用不盡。</p>
+      <span class="badge">譯文</span>如果在農民耕種收穫的季節，不去妨礙生產，糧食便會吃不盡；如果細密的魚網不到大的池沼裡去捕魚，魚鱉就會吃不完；如果砍伐樹木有一定的時間，木材就會用不盡。</p>
       <p><strong>③ 謹庠序之教，申之以孝悌之義，頒白者不負戴于道路矣。七十者衣帛食肉，黎民不饑不寒，然而不王者，未之有也。</strong><br>
-      <span class="badge">譯文</span>重視學校的教育，反復再三說明孝順父母、敬愛兄長的大道理，那麼，鬚髮花白的老人也就不會自己背負或頂著重物在路上行走了。七十歲以上的人有絲綿衣穿，有肉吃，一般百姓餓不著，凍不�，這樣還不能使天下歸服，是從來不曾有過的事。</p>
+      <span class="badge">譯文</span>重視學校的教育，反復再三說明孝順父母、敬愛兄長的大道理，那麼，鬚髮花白的老人也就不會自己背負或頂著重物在路上行走了。七十歲以上的人有絲綿衣穿，有肉吃，一般百姓餓不著，凍不寒，這樣還不能使天下歸服，是從來不曾有過的事。</p>
       <p><strong>④ 狗彘食人食而不知檢，塗有餓莩而不知發。</strong><br>
       <span class="badge">譯文</span>富貴人家的豬狗吃人所吃的糧食，卻不約束制止；道路上有餓死的人，卻不知開倉濟民。</p>
       <h3>2. 《赤壁賦》指定段落（「蘇子愀然……吾與子之所共適」）</h3>
@@ -473,38 +439,12 @@
         範例：① 儘管這次考試很難，<span class="bar-2">||（轉折）</span> ② 但是他平時基礎打得牢，<span class="bar-1">|（因果）</span> ③ 所以依然考出了高分。
       </div>
     </div>
-    <!-- ✅ 新增：名句二溫習卡 -->
+    <!-- ✅ 名句二溫習卡 -->
     <div class="section-card">
       <h2>六、 名篇名句二（必背）</h2>
       <table>
         <thead><tr><th>序號</th><th>名句</th><th>出處</th></tr></thead>
-        <tbody>
-          <tr><td>1</td><td>滿招損，謙受益</td><td>《尚書》</td></tr>
-          <tr><td>2</td><td>輔車相依，唇亡齒寒</td><td>《左傳˙僖公五年》</td></tr>
-          <tr><td>3</td><td>欲加之罪，其無辭乎（何患無辭）</td><td>《左傳˙僖公十年》</td></tr>
-          <tr><td>4</td><td>居安思危，思則有備，有備無患</td><td>《左傳˙襄公十一年》</td></tr>
-          <tr><td>5</td><td>外舉不棄仇，內舉不失親</td><td>《左傳˙襄公二十一年》</td></tr>
-          <tr><td>6</td><td>人心之不同，如其面焉</td><td>《左傳˙襄公三十一年》</td></tr>
-          <tr><td>7</td><td>人誰無過？過而能改，善莫大焉</td><td>《左傳˙宣公二年》</td></tr>
-          <tr><td>8</td><td>多行不義必自斃</td><td>《左傳˙隱公元年》</td></tr>
-          <tr><td>9</td><td>防民之口，甚於防川</td><td>《國語˙周語上》</td></tr>
-          <tr><td>10</td><td>前事不忘，後事之師</td><td>《戰國策˙趙策》</td></tr>
-          <tr><td>11</td><td>士為知己者死，女為悅己者容</td><td>《戰國策˙趙策》</td></tr>
-          <tr><td>12</td><td>亡羊而補牢，猶未遲也</td><td>《戰國策˙楚策》</td></tr>
-          <tr><td>13</td><td>日中則移，月滿則虧，物盛則衰</td><td>《戰國策˙秦策》</td></tr>
-          <tr><td>14</td><td>鷸蚌相爭，漁翁得利</td><td>《戰國策˙燕策》</td></tr>
-          <tr><td>15</td><td>知己知彼，百戰不殆</td><td>《孫子兵法˙謀攻》</td></tr>
-          <tr><td>16</td><td>功成而弗居。夫唯弗居，是以不去</td><td>《老子˙二章》</td></tr>
-          <tr><td>17</td><td>見素抱樸，少私寡欲</td><td>《老子˙十九章》</td></tr>
-          <tr><td>18</td><td>曲則全，枉則直</td><td>《老子˙二十二章》</td></tr>
-          <tr><td>19</td><td>知人者智，自知者明</td><td>《老子˙三十三章》</td></tr>
-          <tr><td>20</td><td>大方無隅，大器晚成，大音希聲，大象無形</td><td>《老子˙四十一章》</td></tr>
-          <tr><td>21</td><td>知足不辱，知止不殆</td><td>《老子˙四十四章》</td></tr>
-          <tr><td>22</td><td>大直若屈，大巧若拙</td><td>《老子˙四十五章》</td></tr>
-          <tr><td>23</td><td>禍兮福之所倚，福兮禍之所伏</td><td>《老子˙五十八章》</td></tr>
-          <tr><td>24</td><td>千里之行，始於足下</td><td>《老子˙六十四章》</td></tr>
-          <tr><td>25</td><td>天網恢恢，疏而不漏</td><td>《老子˙七十三章》</td></tr>
-        </tbody>
+        <tbody id="notes-mingju-tbody"></tbody>
       </table>
     </div>
     <div class="section-card">
@@ -531,26 +471,289 @@
       </div>
     </div>
     <div class="filter-bar">
-      <button class="filter-btn active" onclick="filterCategory('all', this)">全部題目</button>
-      <button class="filter-btn" onclick="filterCategory('lit', this)">文學常識與課文</button>
-      <button class="filter-btn" onclick="filterCategory('poem', this)">蘇辛詞與文言翻譯</button>
-      <button class="filter-btn" onclick="filterCategory('syntax', this)">單複句與二重複句</button>
-      <button class="filter-btn" onclick="filterCategory('mingju2', this)">名句二</button>
+      <button class="filter-btn active" onclick="filterCategory('all', this)">全部題目（50）</button>
+      <button class="filter-btn" onclick="filterCategory('lit', this)">文學常識與課文（18）</button>
+      <button class="filter-btn" onclick="filterCategory('poem', this)">蘇辛詞與文言翻譯（17）</button>
+      <button class="filter-btn" onclick="filterCategory('syntax', this)">單複句與二重複句（15）</button>
+      <button class="filter-btn" onclick="filterCategory('mingju2', this)">📜 名句二（全部 25 條）</button>
     </div>
     <div id="quiz-container"></div>
   </div>
 </div>
 <script>
+// ========= 核心狀態 =========
+let currentMode = 'notes';
+let currentFilter = 'all';
+let wrongOnlyMode = false;
+let answerState = {};
+
+// ========= 名句二資料（25 條，全部顯示） =========
+const mingjuList = [
+  {n:1,  t:"滿招損，謙受益", s:"《尚書》"},
+  {n:2,  t:"輔車相依，唇亡齒寒", s:"《左傳˙僖公五年》"},
+  {n:3,  t:"欲加之罪，其無辭乎（何患無辭）", s:"《左傳˙僖公十年》"},
+  {n:4,  t:"居安思危，思則有備，有備無患", s:"《左傳˙襄公十一年》"},
+  {n:5,  t:"外舉不棄仇，內舉不失親", s:"《左傳˙襄公二十一年》"},
+  {n:6,  t:"人心之不同，如其面焉", s:"《左傳˙襄公三十一年》"},
+  {n:7,  t:"人誰無過？過而能改，善莫大焉", s:"《左傳˙宣公二年》"},
+  {n:8,  t:"多行不義必自斃", s:"《左傳˙隱公元年》"},
+  {n:9,  t:"防民之口，甚於防川", s:"《國語˙周語上》"},
+  {n:10, t:"前事不忘，後事之師", s:"《戰國策˙趙策》"},
+  {n:11, t:"士為知己者死，女為悅己者容", s:"《戰國策˙趙策》"},
+  {n:12, t:"亡羊而補牢，猶未遲也", s:"《戰國策˙楚策》"},
+  {n:13, t:"日中則移，月滿則虧，物盛則衰", s:"《戰國策˙秦策》"},
+  {n:14, t:"鷸蚌相爭，漁翁得利", s:"《戰國策˙燕策》"},
+  {n:15, t:"知己知彼，百戰不殆", s:"《孫子兵法˙謀攻》"},
+  {n:16, t:"功成而弗居。夫唯弗居，是以不去", s:"《老子˙二章》"},
+  {n:17, t:"見素抱樸，少私寡欲", s:"《老子˙十九章》"},
+  {n:18, t:"曲則全，枉則直", s:"《老子˙二十二章》"},
+  {n:19, t:"知人者智，自知者明", s:"《老子˙三十三章》"},
+  {n:20, t:"大方無隅，大器晚成，大音希聲，大象無形", s:"《老子˙四十一章》"},
+  {n:21, t:"知足不辱，知止不殆", s:"《老子˙四十四章》"},
+  {n:22, t:"大直若屈，大巧若拙", s:"《老子˙四十五章》"},
+  {n:23, t:"禍兮福之所倚，福兮禍之所伏", s:"《老子˙五十八章》"},
+  {n:24, t:"千里之行，始於足下", s:"《老子˙六十四章》"},
+  {n:25, t:"天網恢恢，疏而不漏", s:"《老子˙七十三章》"}
+];
+
+// ========= 題庫：50 題（不含名句二） =========
 const questions = [
-// ========== 原本 1-20 舊題完整保留 ==========
+// ===== lit 文學常識與課文：18 題 =====
 {id:1,cat:"lit",catName:"文學常識",q:"下列關於「賦」這一文體的敘述，哪一項是錯誤的？",opts:["A. 賦是介於韻文與散文之間的綜合性文體，古代歸類為韻文。","B. 起源於戰國末期，由《詩經》與《楚辭》演變而來。","C. 句子以五言、七言為主，講求平仄對仗，完全不使用問答形式。","D. 蘇軾《赤壁賦》是宋代文賦的最高代表作，融合散文流暢與韻文音律。"],ans:2,exp:"賦的句子以「四言、六言」為主，講求文采，多採用「問答形式」和「鋪張手法」（如《赤壁賦》即採用主客問答）。"},
 {id:2,cat:"lit",catName:"文學常識",q:"先秦散文一般分為「說理（諸子）散文」和「敘事（歷史）散文」兩大類，下列哪組全部屬於「說理散文」？",opts:["A. 《論語》、《莊子》、《韓非子》","B. 《孟子》、《左傳》、《戰國策》","C. 《荀子》、《國語》、《尚書》","D. 《春秋》、《莊子》、《孟子》"],ans:0,exp:"說理散文代表作：儒家《論語》《孟子》《荀子》、道家《莊子》、法家《韓非子》。《左傳》《戰國策》《國語》《尚書》《春秋》皆為敘事（歷史）散文。"},
 {id:3,cat:"lit",catName:"《知魚之樂》",q:"關於《知魚之樂》一文及莊子，下列哪項說法正確？",opts:["A. 本文選自《莊子·逍遙遊》，體裁為語錄體。","B. 莊子名周，戰國時齊國人，政治上主張嚴刑峻法。","C. 《莊子》今存三十三篇，一般相信外篇與雜篇共二十六篇為莊子親自手著。","D. 本文選自《莊子·秋水篇》，體裁為寓言體，莊子追求撇開成見、開敞澄清的心靈。"],ans:3,exp:"《知魚之樂》選自《莊子·秋水篇》，體裁為「寓言體」；莊子是戰國時「宋國蒙人」，否定法制；《莊子》內篇（七篇）一般信為莊子手著，外篇和雜篇（二十六篇）則可能出自門人和後學。"},
 {id:4,cat:"lit",catName:"《蘇秦約縱》",q:"在《蘇秦約縱》中，蘇秦的嫂嫂在他封相後「蛇行匍伏，四拜自跪而謝」，並坦白原因是「以季子位尊而多金」。這反映了什麼人情世態？",opts:["A. 長幼有序、兄友弟恭的傳統宗法倫理","B. 世人勢利、「前倨後恭」的人情冷暖與世態炎涼","C. 戰國時期縱橫家游說成功後的政治特權","D. 家人之間對蘇秦多年苦讀的真誠敬佩"],ans:1,exp:"蘇秦落魄時嫂嫂不為炊（「前倨」），發達後嫂嫂三十里外伏地迎接（「後恭」），正反映了世人勢利、趨炎附勢的「人情冷暖」、「世態炎涼」。"},
 {id:5,cat:"lit",catName:"《寡人之於國也章》",q:"孟子在《寡人之於國也章》中，並未採用下列哪一種方法來委婉諷諫梁惠王所行實非仁政？",opts:["A. 說「五十步笑百步」的寓言故事為喻，指出梁惠王與鄰國之政無本質區別。","B. 用戰爭打比方，委婉指出梁惠王好戰殘民。","C. 直接當面斥責梁惠王昏庸無道，威脅將離魏赴齊。","D. 舉「狗彘食人食而不知檢，塗有餓莩而不知發」作類比，諷諭其揮霍殘民。"],ans:2,exp:"孟子採用的是「委婉諷諫」，並「沒有直指其非」，而是通過寓言設喻、戰爭比方、說明仁政內容及類比諷諭四個步驟進行。"},
 {id:6,cat:"lit",catName:"《赤壁賦》",q:"《赤壁賦》全文以作者的感情變化為線索，其感情起伏的正確順序與內容是：",opts:["A. 悲（嘆戰亂）→ 樂（飲酒放歌）→ 悲（感懷被貶）","B. 樂（泛舟賞景飲酒）→ 悲（聞簫嘆人生短促）→ 樂（悟水月變與不變之理）","C. 樂（追慕周瑜功業）→ 悲（哀嘆壯志難酬）→ 樂（決定歸隱山林）","D. 悲（秋夜淒涼）→ 樂（主客問答暢飲）→ 悲（宴終人散）"],ans:1,exp:"《赤壁賦》感情線索為「樂—悲—樂」：第一層賞景泛舟之「樂」；第二層洞簫悲涼引發人生短促之「悲」；第三層以水月為喻闡明變與不變哲理後的曠達之「樂」。"},
-{id:7,cat:"lit",catName:"文學常識",q:"先秦諸子「十家」之中，不包含下列哪一家？",opts:["A. 陰陽家","B. 縱橫家","C. 小說家","D. 兵家"],ans:3,exp:"諸子十家為：儒、道、陰陽、法、名、墨、縱橫、雜、農、小說（《漢書·藝文志》記載「諸子十家，其可觀者九家而已」，不包含兵家）。"},
-{id:8,cat:"poem",catName:"蘇辛詞對比",q:"下列關於蘇軾《念奴嬌·赤壁懷古》與辛棄疾《永遇樂·京口北固亭懷古》的比較，哪一項是正確的？",opts:["A. 蘇詞作於南宋戰亂時期，基調悲憤沉鬱；辛詞作於北宋安定時期，基調高逸曠達。","B. 兩首詞同屬豪放詞派，均出現「千古、風流、人道、江山、當年」等共同詞語。","C. 蘇詞主要運用對比修辭，不涉及歷史典故；辛詞則通篇只用比喻。","D. 蘇詞抒發抗金復國的愛國壯志；辛詞則追求從痛苦中超拔解脫。"],ans:1,exp:"蘇詞作於北宋（高逸曠達），辛詞作於南宋（悲憤沉鬱）；兩首詞同屬豪放詞派，且確實有「千古、風流、人道、江山、當年」等共同詞語。"},
-{id:9,cat:"poem",catName:"蘇辛詞對比",q:"在《永遇樂·京口北固亭懷古》下闋中，辛棄疾運用了「劉義隆（元嘉草草）」的典故，其主要作用是什麼？",opts:["A. 讚揚南朝宋文帝北伐的英勇氣概","B. 表達作者渴望像孫權一樣坐鎮江東的熱情","C. 委婉勸喻當權者（韓侂冑）切勿草率北伐行事","D. 感嘆北方百姓在金人統治下忘卻國恥"],ans:2,exp:"下闋三個典故作用：①劉義隆：委婉勸喻韓侂冑不要草率行事；②拓跋燾（佛狸祠）：不滿南宋不圖恢復及百姓忘卻國恥；③廉頗：抒發壯志未酬、報國無門的苦悶。"},
-{id:10,cat:"poem",catName:"蘇辛詞對比",q:"辛棄疾在《永遇樂》中運用「廉頗」典故，與自己形成古今對比，抒發了怎樣的情感？",opts:["A. 報國無門、壯志難酬的苦悶與憤懣","B. 年老體衰、渴望告老還鄉的閒適","C. 對歷史人物貪婪好戰的批判","D. 對自然永恆與人生無常的哲理反思"],ans:0,exp:"廉頗年老仍思為國效力卻遭小人排擠，辛棄疾以廉頗自比，抒發自己空有抗金抱負卻報國無門的憤懣與苦悶。"},
-{id:11,cat:"poem",catName:"《寡人之於國也章》翻譯",q:"《寡人之於國也章》中「數罟不入洿池，魚鱉不可勝食也」的「數罟」與「洿池」分別解作什麼？",opts:["A. 計算魚網的數量 ／ 乾涸的池塘","B. 細密的魚網 ／ 大的池沼（深池）","C. 破損的魚網 ／ 流動的河水","D. 多次撒網 ／ 人工開鑿的水渠"],ans:1,exp:"「數（cù）
+{id:7,cat:"lit",catName:"文學常識",q:"先秦諸子「十家」之中，不包含下列哪一家？",opts:["A. 陰陽家","B. 縱橫家","C. 小說家","D. 兵家"],ans:3,exp:"諸子十家為：儒、道、陰陽、法、名、墨、縱橫、雜、農、小說（《漢書·藝文志》記載，不包含兵家）。"},
+{id:8,cat:"lit",catName:"文學常識",q:"「韻文」泛指用韻或押韻的文體，下列哪一項不屬於韻文？",opts:["A. 詩、詞、曲","B. 歌謠、賦","C. 有韻的頌、贊、箴銘、哀誄","D. 先秦說理散文《論語》"],ans:3,exp:"《論語》屬說理（諸子）散文，不押韻，不屬韻文。詩、詞、曲、歌謠、賦及有韻的頌贊箴銘哀誄均屬韻文。"},
+{id:9,cat:"lit",catName:"文學常識",q:"關於「賦」的發展方向，下列敘述何者正確？",opts:["A. 向駢文方向發展為「駢賦」和「律賦」，向散文方向發展為「文賦」。","B. 向小說方向發展為「傳奇」，向戲曲方向發展為「雜劇」。","C. 向語錄方向發展為「語錄體」，向寓言方向發展為「寓言體」。","D. 向詩歌方向發展為「律詩」，向詞方向發展為「長調」。"],ans:0,exp:"賦向駢文方向發展為「駢賦」「律賦」，向散文方向發展為「文賦」，蘇軾《赤壁賦》即宋代文賦最高代表作。"},
+{id:10,cat:"lit",catName:"《知魚之樂》",q:"《莊子》一書今存三十三篇，其中一般相信為莊子親自手著的是：",opts:["A. 內篇七篇","B. 外篇十五篇","C. 雜篇十一篇","D. 外篇與雜篇共二十六篇"],ans:0,exp:"《莊子》內篇七篇一般信為莊子手著；外篇和雜篇共二十六篇可能出自莊子門人和後學之手。"},
+{id:11,cat:"lit",catName:"《知魚之樂》",q:"下列關於莊子思想的敘述，哪一項是錯誤的？",opts:["A. 人生觀主張順任自然，反對世俗文化與禮教束縛。","B. 政治上否定法制。","C. 追求撇開成見成規、開敞澄清的心靈與逍遙觀賞的人生。","D. 主張嚴刑峻法，以法治國，強調君權至上。"],ans:3,exp:"莊子屬道家，政治上「否定法制」，主張順任自然；「嚴刑峻法、以法治國」是法家（如韓非子）的主張。"},
+{id:12,cat:"lit",catName:"《蘇秦約縱》",q:"「前倨後恭」這個成語出自《蘇秦約縱》，「倨」與「恭」分別是什麼意思？",opts:["A. 倨：傲慢；恭：恭敬","B. 倨：貧窮；恭：富有","C. 倨：拒絕；恭：接受","D. 倨：離開；恭：迎接"],ans:0,exp:"「倨」是傲慢，「恭」是恭敬。「前倨後恭」形容人勢利，先前傲慢，後來恭敬。"},
+{id:13,cat:"lit",catName:"《寡人之於國也章》",q:"《寡人之於國也章》選自下列哪一部典籍？",opts:["A. 《孟子·梁惠王上》","B. 《孟子·公孫丑上》","C. 《荀子·勸學》","D. 《論語·先進》"],ans:0,exp:"《寡人之於國也章》選自《孟子·梁惠王上》，記錄孟子與梁惠王的問答。"},
+{id:14,cat:"lit",catName:"《寡人之於國也章》",q:"孟子用「五十步笑百步」的寓言，主要想說明什麼？",opts:["A. 逃跑五十步的士兵比逃跑一百步的士兵勇敢。","B. 梁惠王自以為比鄰國君主用心，其實同樣好戰殘民，本質無別。","C. 戰爭中逃跑是明智之舉。","D. 鄰國君主比梁惠王更昏庸。"],ans:1,exp:"孟子以「五十步笑百步」為喻，指出梁惠王與鄰國之政並無本質區別，都是好戰殘民，並非真正行仁政。"},
+{id:15,cat:"lit",catName:"《赤壁賦》",q:"《赤壁賦》中「客」吹洞簫，簫聲悲涼，引發主客問答。「客」感嘆的主要內容是：",opts:["A. 清風明月之美無人欣賞","B. 曹操等英雄消逝，人生短促、生命渺小","C. 赤壁之戰的戰略失誤","D. 蘇軾被貶黃州的不公"],ans:1,exp:"「客」感嘆曹操等英雄消逝，並哀嘆人生短促、生命渺小，流露出對人生無常的悲傷感傷之情。"},
+{id:16,cat:"lit",catName:"《赤壁賦》",q:"蘇子以「水」與「月」為喻，闡明「變與不變」的哲理，其最終目的是：",opts:["A. 證明江水永恆、月亮不變","B. 勸客人不要再飲酒","C. 擺脫苦悶，轉為曠達超脫的喜悅","D. 批評曹操的野心"],ans:2,exp:"蘇子指出清風明月是造物者的無盡寶藏，可與友人共同享用，從而擺脫苦悶，轉為曠達超脫的喜悅之情。"},
+{id:17,cat:"lit",catName:"文學常識",q:"下列哪一組典籍全部屬於「敘事（歷史）散文」？",opts:["A. 《論語》、《孟子》、《荀子》","B. 《莊子》、《韓非子》、《墨子》","C. 《春秋》、《左傳》、《國語》、《戰國策》","D. 《老子》、《孫子兵法》、《商君書》"],ans:2,exp:"敘事（歷史）散文包括《春秋》《左傳》《尚書》《國語》《戰國策》；A、B、D 多為說理（諸子）散文或兵書、法家著作。"},
+{id:18,cat:"lit",catName:"文學常識",q:"「諸子十家」中，主張「兼愛」「非攻」的是哪一家？",opts:["A. 儒家","B. 道家","C. 墨家","D. 法家"],ans:2,exp:"墨家主張「兼愛」「非攻」「尚賢」「節用」，代表人物為墨子。儒家講仁禮，道家講自然無為，法家講法治。"},
+
+// ===== poem 蘇辛詞與文言翻譯：17 題 =====
+{id:19,cat:"poem",catName:"蘇辛詞對比",q:"下列關於蘇軾《念奴嬌·赤壁懷古》與辛棄疾《永遇樂·京口北固亭懷古》的比較，哪一項是正確的？",opts:["A. 蘇詞作於南宋戰亂時期，基調悲憤沉鬱；辛詞作於北宋安定時期，基調高逸曠達。","B. 兩首詞同屬豪放詞派，均出現「千古、風流、人道、江山、當年」等共同詞語。","C. 蘇詞主要運用對比修辭，不涉及歷史典故；辛詞則通篇只用比喻。","D. 蘇詞抒發抗金復國的愛國壯志；辛詞則追求從痛苦中超拔解脫。"],ans:1,exp:"蘇詞作於北宋（高逸曠達），辛詞作於南宋（悲憤沉鬱）；兩首詞同屬豪放詞派，且確實有「千古、風流、人道、江山、當年」等共同詞語。"},
+{id:20,cat:"poem",catName:"蘇辛詞對比",q:"在《永遇樂·京口北固亭懷古》下闋中，辛棄疾運用了「劉義隆（元嘉草草）」的典故，其主要作用是什麼？",opts:["A. 讚揚南朝宋文帝北伐的英勇氣概","B. 表達作者渴望像孫權一樣坐鎮江東的熱情","C. 委婉勸喻當權者（韓侂冑）切勿草率北伐行事","D. 感嘆北方百姓在金人統治下忘卻國恥"],ans:2,exp:"下闋三個典故作用：①劉義隆：委婉勸喻韓侂冑不要草率行事；②拓跋燾（佛狸祠）：不滿南宋不圖恢復及百姓忘卻國恥；③廉頗：抒發壯志未酬、報國無門的苦悶。"},
+{id:21,cat:"poem",catName:"蘇辛詞對比",q:"辛棄疾在《永遇樂》中運用「廉頗」典故，與自己形成古今對比，抒發了怎樣的情感？",opts:["A. 報國無門、壯志難酬的苦悶與憤懣","B. 年老體衰、渴望告老還鄉的閒適","C. 對歷史人物貪婪好戰的批判","D. 對自然永恆與人生無常的哲理反思"],ans:0,exp:"廉頗年老仍思為國效力卻遭小人排擠，辛棄疾以廉頗自比，抒發自己空有抗金抱負卻報國無門的憤懣與苦悶。"},
+{id:22,cat:"poem",catName:"《寡人之於國也章》翻譯",q:"《寡人之於國也章》中「數罟不入洿池，魚鱉不可勝食也」的「數罟」與「洿池」分別解作什麼？",opts:["A. 計算魚網的數量 ／ 乾涸的池塘","B. 細密的魚網 ／ 大的池沼（深池）","C. 破損的魚網 ／ 流動的河水","D. 多次撒網 ／ 人工開鑿的水渠"],ans:1,exp:"數（cù）罟：細密的魚網；洿池：大池沼。孟子主張不要用細網捕魚，保護漁業資源，是仁政的具體措施之一。"},
+{id:23,cat:"poem",catName:"《赤壁賦》翻譯",q:"《赤壁賦》「寄蜉蝣於天地，渺滄海之一粟」句中「蜉蝣」與「一粟」分別比喻什麼？",opts:["A. 比喻人生短暫 ／ 比喻人在天地間極其渺小","B. 比喻秋蟲鳴叫 ／ 比喻糧食珍貴","C. 比喻仙人遨遊 ／ 比喻明月永存","D. 比喻江水無盡 ／ 比喻清風有聲"],ans:0,exp:"「蜉蝣」朝生暮死，喻人生短暫；「滄海之一粟」喻人在天地間渺小。此為客感嘆人生無常、生命渺小的名句。"},
+{id:24,cat:"poem",catName:"《寡人之於國也章》翻譯",q:"「填然鼓之，兵刃既接，棄甲曳兵而走」句中「走」的意思是：",opts:["A. 步行","B. 逃跑","C. 走開","D. 進攻"],ans:1,exp:"古漢語「走」意為「跑、逃跑」，此處指士兵拋下盔甲、拖著兵器逃跑。"},
+{id:25,cat:"poem",catName:"《寡人之於國也章》翻譯",q:"「謹庠序之教，申之以孝悌之義」中「庠序」指什麼？",opts:["A. 古代學校","B. 倉庫","C. 市場","D. 軍隊"],ans:0,exp:"「庠序」指古代學校。孟子主張重視學校教育，反復說明孝順父母、敬愛兄長的道理。"},
+{id:26,cat:"poem",catName:"《寡人之於國也章》翻譯",q:"「狗彘食人食而不知檢，塗有餓莩而不知發」中「餓莩」的意思是：",opts:["A. 餓死的人","B. 飢餓的豬狗","C. 多餘的糧食","D. 路邊的野草"],ans:0,exp:"「餓莩」指餓死的人。此句諷諭富貴人家豬狗吃人食卻不約束，路上有餓死者卻不開倉濟民。"},
+{id:27,cat:"poem",catName:"《赤壁賦》翻譯",q:"《赤壁賦》「蘇子愀然，正襟危坐」中「愀然」與「危坐」分別是：",opts:["A. 高興的樣子 ／ 隨意坐著","B. 容色改變、憂愁的樣子 ／ 端正地坐著","C. 憤怒的樣子 ／ 站立起來","D. 疲倦的樣子 ／ 躺下休息"],ans:1,exp:"「愀然」指容色改變、憂愁的樣子；「危坐」指端正地坐著。"},
+{id:28,cat:"poem",catName:"《赤壁賦》翻譯",q:"《赤壁賦》「山川相繆，鬱乎蒼蒼」中「相繆」的意思是：",opts:["A. 互相爭鬥","B. 盤繞、交錯","C. 互相遠離","D. 清晰分明"],ans:1,exp:"「相繆」指盤繞、交錯，形容山河相互環繞之貌。"},
+{id:29,cat:"poem",catName:"《赤壁賦》翻譯",q:"《赤壁賦》「釃酒臨江，橫槊賦詩」中「釃酒」與「橫槊」分別是：",opts:["A. 倒掉酒 ／ 放下長矛","B. 斟酒 ／ 橫執長矛","C. 釀酒 ／ 折斷長矛","D. 買酒 ／ 豎起旗幟"],ans:1,exp:"「釃酒」指斟酒；「橫槊」指橫執長矛。此句寫曹操面對大江斟酒、橫執長矛吟詩的英雄氣概。"},
+{id:30,cat:"poem",catName:"《赤壁賦》翻譯",q:"《赤壁賦》「況吾與子漁樵於江渚之上，侶魚蝦而友麋鹿」中「侶」與「友」的用法是：",opts:["A. 名詞，伴侶、朋友","B. 意動用法，以……為伴侶、以……為朋友","C. 使動用法，使……成為伴侶","D. 形容詞，親密的"],ans:1,exp:"「侶」「友」在此為意動用法，即「以魚蝦為伴侶、以麋鹿為朋友」。"},
+{id:31,cat:"poem",catName:"《赤壁賦》翻譯",q:"《赤壁賦》「哀吾生之須臾，羨長江之無窮」中「須臾」的意思是：",opts:["A. 片刻、短暫","B. 永恆","C. 漫長","D. 空虛"],ans:0,exp:"「須臾」指片刻、短暫，與「長江之無窮」形成對比，感嘆人生短促。"},
+{id:32,cat:"poem",catName:"《赤壁賦》翻譯",q:"《赤壁賦》「盈虛者如彼，而卒莫消長也」中「盈虛」與「消長」分別指：",opts:["A. 盈：充滿；虛：空虛 ／ 消：消失；長：生長","B. 盈：圓；虛：缺 ／ 消：消減；長：增長","C. 盈：多；虛：少 ／ 消：消費；長：長久","D. 盈：滿月；虛：新月 ／ 消：消退；長：長度"],ans:1,exp:"「盈虛」指月亮的圓缺；「消長」指消減與增長。蘇子以此說明月亮雖時圓時缺，但最終沒有增減。"},
+{id:33,cat:"poem",catName:"《赤壁賦》翻譯",q:"《赤壁賦》「惟江上之清風，與山間之明月……是造物者之無盡藏也，而吾與子之所共適」中「共適」的意思是：",opts:["A. 共同適應","B. 共同享有","C. 共同前往","D. 共同離開"],ans:1,exp:"「共適」指共同享有。清風明月是大自然無窮無盡的寶藏，蘇子與友人可共同享用。"},
+{id:34,cat:"poem",catName:"蘇辛詞對比",q:"蘇軾《念奴嬌·赤壁懷古》上闋「三國周郎赤壁」運用周瑜典故，主要表達：",opts:["A. 對英雄的敬仰懷念，感慨時光流逝、物是人非","B. 對曹操的批判","C. 對孫權的讚美","D. 對諸葛亮的推崇"],ans:0,exp:"蘇詞上闋以「三國周郎赤壁」表達對英雄的敬仰懷念，並感慨時光流逝、物是人非，與自己年歲將老、壯志難酬形成對照。"},
+{id:35,cat:"poem",catName:"蘇辛詞對比",q:"辛棄疾《永遇樂》上闋運用「孫權」與「劉裕」典故，主要表達：",opts:["A. 對歷史人物的批評","B. 渴望救國的熱情與決心收復中原的遠大抱負","C. 對自然山水的讚美","D. 對隱居生活的嚮往"],ans:1,exp:"上闋孫權典表達渴望救國的熱情，劉裕典表達決心收復中原的遠大抱負。"},
+
+// ===== syntax 單複句與二重複句：15 題 =====
+{id:36,cat:"syntax",catName:"單複句",q:"下列句子中，哪一句是單句？",opts:["A. 雖然天氣很冷，但是同學們仍然堅持晨跑。","B. 他不但自己學得好，而且還主動幫助同學。","C. 我們班的班長小明昨天在圖書館認真地看書。","D. 因為下雨，所以運動會延期舉行。"],ans:2,exp:"C 只有一套主謂結構（主語「班長小明」，謂語「看書」），其餘修飾成分不構成獨立分句，是單句。A 為轉折複句，B 為遞進複句，D 為因果複句。"},
+{id:37,cat:"syntax",catName:"關聯詞",q:"「＿＿你怎麼勸他，他＿＿不會聽。」句中橫線處應填入哪一組關聯詞？",opts:["A. 只有……才……","B. 無論……都……","C. 因為……所以……","D. 不但……而且……"],ans:1,exp:"「無論……都……」表條件關係（無條件），符合句意「不管怎麼勸，他都不聽」。A 表必要條件，C 表因果，D 表遞進，均不合。"},
+{id:38,cat:"syntax",catName:"二重複句",q:"「① 儘管這次考試很難，② 但是他平時基礎打得牢，③ 所以依然考出了高分。」這個二重複句的第一層應劃在哪裡？",opts:["A. ①②之間，關係為轉折","B. ②③之間，關係為因果","C. ①③之間，關係為並列","D. ①②之間，關係為因果"],ans:1,exp:"第一層管得最寬，應劃在②③之間（因果），因為「儘管……但是……」整體作為原因，導致「所以考出高分」。第二層在①②之間為轉折。"},
+{id:39,cat:"syntax",catName:"二重複句",q:"「① 他先整理好筆記，② 然後認真複習重點，③ 最後才安心睡覺。」這個複句的關係類型是：",opts:["A. 並列複句","B. 承接複句","C. 選擇複句","D. 假設複句"],ans:1,exp:"「先……然後……最後……」表示動作先後相承，屬承接複句。"},
+{id:40,cat:"syntax",catName:"關聯詞",q:"「＿＿你不同意，我們＿＿改天再去。」句中橫線處應填入哪一組關聯詞？",opts:["A. 如果……就……","B. 不但……而且……","C. 雖然……但是……","D. 因為……所以……"],ans:0,exp:"「如果……就……」表假設關係，符合句意「假如你不同意，我們就改天再去」。"},
+{id:41,cat:"syntax",catName:"關聯詞",q:"「他＿＿自己成績優秀，＿＿主動幫助成績落後的同學。」句中橫線處應填入哪一組關聯詞？",opts:["A. 不但……而且……","B. 只有……才……","C. 無論……都……","D. 與其……不如……"],ans:0,exp:"「不但……而且……」表遞進關係，符合「成績優秀」到「主動幫助同學」的遞進語意。"},
+{id:42,cat:"syntax",catName:"關聯詞",q:"「＿＿犧牲自己，＿＿出賣同志。」句中橫線處應填入哪一組關聯詞？",opts:["A. 寧可……也不……","B. 只要……就……","C. 因為……所以……","D. 雖然……但是……"],ans:0,exp:"「寧可……也不……」表選擇關係，符合句意「寧願犧牲自己，也不出賣同志」。"},
+{id:43,cat:"syntax",catName:"單複句",q:"下列關於單句與複句的判別，哪一項是正確的？",opts:["A. 單句只有一套主謂結構；複句由兩個或以上意義相關、結構上互不包含的分句組成。","B. 單句一定有兩個主語；複句一定只有一個主語。","C. 只要句子很長，就一定是複句。","D. 只要句子中有逗號，就一定是複句。"],ans:0,exp:"單句只有一套主謂結構；複句由兩個或以上意義相關、結構上互不包含的分句組成。句子長短、逗號多少並非判別標準。"},
+{id:44,cat:"syntax",catName:"二重複句",q:"「① 因為他平時認真聽講，② 所以基礎很紮實，③ 因此這次考試取得了好成績。」這個二重複句的第一層應劃在哪裡？",opts:["A. ①②之間，關係為因果","B. ②③之間，關係為因果","C. ①③之間，關係為並列","D. ①②之間，關係為轉折"],ans:1,exp:"第一層管得最寬，應劃在②③之間（因果）：①②整體是原因，③是結果。第二層在①②之間為因果。"},
+{id:45,cat:"syntax",catName:"二重複句",q:"「① 他雖然年紀小，② 但是志氣高，③ 而且學習非常刻苦。」這個二重複句的第二層應劃在哪裡？",opts:["A. ①②之間，關係為轉折","B. ②③之間，關係為遞進","C. ①③之間，關係為因果","D. ①②之間，關係為遞進"],ans:0,exp:"第一層在②③之間（遞進），第二層在①②之間（轉折）。「雖然……但是……」構成轉折，「而且」與前面整體構成遞進。"},
+{id:46,cat:"syntax",catName:"關聯詞",q:"「＿＿下雨，運動會＿＿照常舉行。」句中橫線處應填入哪一組關聯詞？",opts:["A. 即使……也……","B. 因為……所以……","C. 只有……才……","D. 不但……而且……"],ans:0,exp:"「即使……也……」表假設讓步關係，符合句意「就算下雨，運動會也照常舉行」。"},
+{id:47,cat:"syntax",catName:"關聯詞",q:"「＿＿你怎麼解釋，他＿＿不相信。」句中橫線處應填入哪一組關聯詞？",opts:["A. 無論……都……","B. 因為……所以……","C. 雖然……但是……","D. 不但……而且……"],ans:0,exp:"「無論……都……」表無條件關係，符合句意「不管怎麼解釋，他都不相信」。"},
+{id:48,cat:"syntax",catName:"二重複句",q:"「① 只要我們堅持努力，② 就一定能克服困難，③ 取得最後勝利。」這個二重複句的第一層應劃在哪裡？",opts:["A. ①②之間，關係為條件","B. ②③之間，關係為承接","C. ①③之間，關係為因果","D. ①②之間，關係為因果"],ans:1,exp:"第一層在②③之間（承接）：「克服困難」後「取得勝利」是先後相承；第二層在①②之間為條件關係（只要……就……）。"},
+{id:49,cat:"syntax",catName:"關聯詞",q:"「＿＿你不同意，＿＿我們就改天再去。」句中橫線處應填入哪一組關聯詞？",opts:["A. 如果……就……","B. 雖然……但是……","C. 不但……而且……","D. 無論……都……"],ans:0,exp:"「如果……就……」表假設關係，符合句意「假如你不同意，我們就改天再去」。"},
+{id:50,cat:"syntax",catName:"單複句",q:"「小明和小華都喜歡打籃球。」這句話屬於：",opts:["A. 單句","B. 並列複句","C. 承接複句","D. 遞進複句"],ans:0,exp:"此句只有一套主謂結構（主語「小明和小華」，謂語「喜歡打籃球」），是單句，不是複句。"}
+];
+
+// ========= 名句二渲染 =========
+function renderMingju() {
+  const container = document.getElementById('quiz-container');
+  container.innerHTML = `
+    <div class="mj-toolbar">
+      <input class="mj-search" id="mj-search" type="text" placeholder="🔍 搜尋名句或出處……" oninput="filterMingju()">
+      <span class="mj-count" id="mj-count">共 25 條</span>
+    </div>
+    <div class="mj-list" id="mj-list"></div>
+  `;
+  renderMingjuList(mingjuList);
+}
+
+function renderMingjuList(list) {
+  const listEl = document.getElementById('mj-list');
+  listEl.innerHTML = list.map(m => `
+    <div class="mj-card">
+      <div class="mj-num">${m.n}</div>
+      <div class="mj-body">
+        <div class="mj-text">${m.t}</div>
+        <div class="mj-src">出處：${m.s}</div>
+      </div>
+    </div>
+  `).join('');
+  document.getElementById('mj-count').textContent = `共 ${list.length} 條`;
+}
+
+function filterMingju() {
+  const kw = document.getElementById('mj-search').value.trim();
+  if (!kw) { renderMingjuList(mingjuList); return; }
+  const filtered = mingjuList.filter(m => m.t.includes(kw) || m.s.includes(kw));
+  renderMingjuList(filtered);
+}
+
+// ========= 模式切換 =========
+function switchMode(mode) {
+  currentMode = mode;
+  const notesView = document.getElementById('notes-view');
+  const quizView = document.getElementById('quiz-view');
+  const btnNotes = document.getElementById('btn-notes');
+  const btnQuiz = document.getElementById('btn-quiz');
+  if (mode === 'notes') {
+    notesView.classList.remove('hidden');
+    quizView.classList.add('hidden');
+    btnNotes.classList.add('active');
+    btnQuiz.classList.remove('active');
+  } else {
+    notesView.classList.add('hidden');
+    quizView.classList.remove('hidden');
+    btnNotes.classList.remove('active');
+    btnQuiz.classList.add('active');
+    renderQuiz();
+  }
+}
+
+// ========= 篩選 =========
+function filterCategory(cat, btn) {
+  currentFilter = cat;
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  renderQuiz();
+}
+
+function toggleWrongOnly() {
+  if (currentFilter === 'mingju2') return; // 名句二不做題
+  wrongOnlyMode = !wrongOnlyMode;
+  const btn = document.getElementById('btn-wrong-only');
+  if (wrongOnlyMode) {
+    btn.textContent = '🔍 顯示全部題目';
+    btn.style.background = '#b45309';
+  } else {
+    btn.textContent = '🔍 只看錯題';
+    btn.style.background = '#475569';
+  }
+  renderQuiz();
+}
+
+function resetQuiz() {
+  answerState = {};
+  wrongOnlyMode = false;
+  const btn = document.getElementById('btn-wrong-only');
+  btn.textContent = '🔍 只看錯題';
+  btn.style.background = '#475569';
+  renderQuiz();
+}
+
+// ========= 渲染題目 =========
+function getFilteredQuestions() {
+  return questions.filter(q => {
+    if (currentFilter !== 'all' && q.cat !== currentFilter) return false;
+    if (wrongOnlyMode) {
+      const st = answerState[q.id];
+      if (!st || st.isCorrect) return false;
+    }
+    return true;
+  });
+}
+
+function renderQuiz() {
+  const container = document.getElementById('quiz-container');
+
+  // 名句二分類：不渲染題目，渲染完整名句表
+  if (currentFilter === 'mingju2') {
+    renderMingju();
+    updateStats();
+    return;
+  }
+
+  const list = getFilteredQuestions();
+  updateStats();
+
+  if (list.length === 0) {
+    container.innerHTML = '<div class="empty-tip">此分類目前沒有題目，或沒有符合「只看錯題」條件的題目。</div>';
+    return;
+  }
+
+  container.innerHTML = list.map(q => {
+    const st = answerState[q.id];
+    const answeredQ = !!st;
+    const optsHtml = q.opts.map((opt, i) => {
+      let cls = 'opt-btn';
+      if (answeredQ) {
+        if (i === q.ans) cls += ' correct';
+        else if (i === st.selected) cls += ' wrong';
+      }
+      const disabled = answeredQ ? 'disabled' : '';
+      return `<button class="${cls}" ${disabled} onclick="selectOption(${q.id}, ${i})">${opt}</button>`;
+    }).join('');
+
+    let expHtml = '';
+    if (answeredQ) {
+      const expCls = st.isCorrect ? 'explanation right-exp' : 'explanation wrong-exp';
+      const head = st.isCorrect ? '✅ 答對了！' : `❌ 答錯了，正確答案是 ${String.fromCharCode(65 + q.ans)}。`;
+      expHtml = `<div class="${expCls}"><strong>${head}</strong><br>${q.exp}</div>`;
+    }
+
+    return `<div class="q-card">
+      <div class="q-header"><span class="q-tag">${q.catName}</span><span style="color:var(--muted);font-size:0.82rem;">第 ${q.id} 題</span></div>
+      <div class="q-title">${q.q}</div>
+      <div class="options-list">${optsHtml}</div>
+      ${expHtml}
+    </div>`;
+  }).join('');
+}
+
+function updateStats() {
+  const total = questions.length;
+  const answeredIds = Object.keys(answerState);
+  const answered = answeredIds.length;
+  const correct = answeredIds.filter(id => answerState[id].isCorrect).length;
+  const rate = answered === 0 ? 0 : Math.round(correct / answered * 100);
+  document.getElementById('stat-answered').textContent = answered;
+  document.getElementById('stat-total').textContent = total;
+  document.getElementById('stat-correct').textContent = correct;
+  document.getElementById('stat-rate').textContent = rate + '%';
+}
+
+// ========= 答題 =========
+function selectOption(qid, optIndex) {
+  if (answerState[qid]) return;
+  const q = questions.find(x => x.id === qid);
+  if (!q) return;
+  const isCorrect = optIndex === q.ans;
+  answerState[qid] = { selected: optIndex, isCorrect };
+  renderQuiz();
+}
+
+// ========= 筆記頁名句表渲染 =========
+function renderNotesMingju() {
+  const tbody = document.getElementById('notes-mingju-tbody');
+  if (!tbody) return;
+  tbody.innerHTML = mingjuList.map(m => `<tr><td>${m.n}</td><td>${m.t}</td><td>${m.s}</td></tr>`).join('');
+}
+
+// ========= 初始化 =========
+document.addEventListener('DOMContentLoaded', () => {
+  renderNotesMingju();
+  renderQuiz();
+});
+</script>
+</body>
+</html>
